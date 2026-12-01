@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+*.log
+.vscode/*
+!.vscode/settings.json
+
+# Private: interview prep, assessment brief, local agent notes
+docs/
+CLAUDE.md

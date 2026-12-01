@@ -1,0 +1,29 @@
+.page { min-height: 100dvh; background: var(--bg); }
+
+.topbar { background: #fff; border-bottom: 1px solid var(--border); }
+.topbarInner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); min-height: 72px; }
+.brand { display: flex; align-items: center; gap: var(--space-3); }
+.property { padding-left: var(--space-3); border-left: 1px solid var(--border); color: var(--text-secondary); font-weight: 500; }
+
+.body { display: flex; flex-direction: column; gap: var(--space-5); padding-top: var(--space-6); padding-bottom: 120px; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--space-7); align-items: start; }
+
+.intro { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-2); }
+.greeting { color: var(--text-secondary); }
+.h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+.lead { font-size: 17px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--border); border-radius: var(--radius-full); font-size: 13px; font-weight: 500; }
+.tick { display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--green); color: var(--on-status); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); margin-top: var(--space-1); }
+
+.sections { display: flex; flex-direction: column; gap: var(--space-7); }
+.section { display: flex; flex-direction: column; gap: var(--space-4); }
+/* Fixed header height so the side panel lines up with the first card */
+.sectionHead { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; min-height: 88px; }
+.sectionHead h2 { font-size: 20px; font-weight: 600; }
+.sectionNote { font-size: 14px; color: var(--text-secondary); }
+.left { margin-top: var(--space-2); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.aside { position: sticky; top: var(--space-6); margin-top: calc(88px + var(--space-4)); }

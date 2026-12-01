@@ -1,0 +1,46 @@
+/* Tier pills: bright, solid, uppercase, left-aligned */
+.pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+.critical { background: var(--red); color: #fff; }
+.missing { background: var(--ink); color: #fff; }
+.high { background: var(--orange); color: var(--on-status); }
+.medium { background: var(--yellow); color: var(--on-status); }
+.done { background: var(--green); color: var(--on-status); }
+
+/* Match indicator: always on the right */
+.match { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); white-space: nowrap; }
+.dots { display: inline-flex; gap: 3px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--empty); }
+.dotOn { background: var(--accent); }
+.dotConflict { background: var(--orange); }
+
+/* Source tag */
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  max-width: 100%;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--accent-soft);
+  border-radius: var(--radius-full);
+  padding: 4px 10px;
+}
+.source svg { color: var(--accent); flex: none; }
+
+/* Segmented progress bar */
+.segments { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; }
+.segment { height: 6px; border-radius: 3px; background: var(--empty-track); transition: background-color 300ms var(--ease-out); }
+.segDone { background: var(--ink); }
+.segCurrent { background: var(--accent); }
